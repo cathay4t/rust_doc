@@ -6,38 +6,50 @@ edition = "2024"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
+aya = { git = "https://github.com/aya-rs/aya" }
+aya-build = { git = "https://github.com/aya-rs/aya"}
+aya-ebpf = { git = "https://github.com/aya-rs/aya"}
+aya-log = { git = "https://github.com/aya-rs/aya"}
+aya-log-ebpf = { git = "https://github.com/aya-rs/aya"}
+base64 = "*"
+burn ="*"
+candle-core = "*"
+candle-nn = "*"
+candle-transformers = "*"
 chrono = "*"
 clap = { version = "*", features = ["cargo", "debug", "derive", "env", "string", "unicode", "unstable-doc", "unstable-v5", "unstable-styles", "wrap_help"] }
 dhcproto = "*"
 env_logger = "*"
 etherparse = "*"
 ethtool = "*"
-futures-util = "*"
 futures-channel = "*"
+futures-util = "*"
 indexmap = "*"
 ipnet = "*"
 ipnetwork = "*"
 libc = "*"
 log = "*"
 mio = "*"
-nix = { version = "*", features = ["fs", "hostname", "ioctl", "net", "poll", "time", "term", "uio", "user", "zerocopy", "event"] }
+mozim =  { git = "https://github.com/nispor/mozim/" }
+nispor = { git = "https://github.com/nispor/nispor" }
+nix = { version = "*", features = ["fs", "hostname", "ioctl", "net", "poll", "time", "term", "uio", "user", "zerocopy", "event", "sched"] }
 pastey = "*"
+pin-init = "*"
 regex = "*"
+reqwest = "*"
+rtnetlink = { git = "https://github.com/rust-netlink/rtnetlink/" }
 serde = {version = "*", features = ["derive"]}
 serde_json = "*"
 serde_yaml = "*"
 smol = "*"
 syslog = "*"
+tokenizers = "*"
 tokio = { version = "*", features = ["full"] }
 tokio-stream = "*"
+tokio-uring = "*"
 tokio-util = { version = "*", features = ["time"] }
+toml = "*"
 uuid = { version = "*" }
 zbus = "*"
 zvariant = "*"
-toml = "*"
-rtnetlink = { git = "https://github.com/rust-netlink/rtnetlink/" }
-nispor = { git = "https://github.com/nispor/nispor" }
-mozim =  { git = "https://github.com/nispor/mozim/" }
-base64 = "*"
-pin-init = "*"
-reqwest = "*"
+network-types = "*"
